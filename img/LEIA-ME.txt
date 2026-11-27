@@ -1,0 +1,3 @@
+Coloque aqui as imagens do site.
+A lista completa com o nome de cada arquivo está no README.md, na pasta principal.
+Depois de copiar as imagens, pode apagar este arquivo.
